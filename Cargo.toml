@@ -16,7 +16,7 @@ include = ["/src", "/tests", "/docs", "/README.md", "/LICENSE", "/CHANGELOG.md"]
 clap = { version = "4", features = ["derive", "env", "wrap_help"] }
 clap_complete = "4.5"
 clap-version-flag = "1.0.7"
-clap_mangen = "0.2"
+clap_mangen = "0.3"
 comfy-table = "7"
 reqwest = { version = "0.13", default-features = false, features = ["blocking", "json", "rustls", "http2", "system-proxy"] }
 serde = { version = "1", features = ["derive"] }
